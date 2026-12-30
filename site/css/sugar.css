@@ -36,6 +36,7 @@ a:hover {color: #2fb3db;}
 
 /* header */
 #header.scrolled { background: #2fb3db; }
+#header.scrolled .wrap span { color: #fff; }
 
 .sugar-container .position { background: #14bce1; }
 .sugar-container .position h4 {color: #333;}

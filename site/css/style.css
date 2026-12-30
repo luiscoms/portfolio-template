@@ -199,7 +199,9 @@ width: 20px;
 #about {background-image: url(../images/bg-user.png); }
 #personalinfo {background-image: url(../images/bg-nameplate.png); }
 #education {background-image: url(../images/bg-certificate.png); }
-#employment {background-image: url(../images/bg-share_alt.png); }
+#employment, #experience {background-image: url(../images/bg-share_alt.png); }
+#leadership {background-image: url(../images/bg-group.png); }
+#toastmasters {background-image: url(../images/bg-comments.png); }
 #services {background-image: url(../images/bg-ok_2.png); }
 #skills {background-image: url(../images/bg-cogwheels.png); }
 #bonus {background-image: url(../images/bg-gift.png); }
@@ -213,26 +215,31 @@ width: 20px;
 #download {background-image: url(../images/bg-paperclip.png); }
 
 /* home block */
-#home .wrap .row {padding-top: 60px; padding-bottom: 30px !important;}
-#animation {position: relative; height: 300px;}
-#animation * {position: absolute; }
+#home .wrap .row {padding-top: 70px; padding-bottom: 50px !important;}
+#animation {position: relative; height: auto; padding: 20px 0 10px;}
+#animation * {position: relative; }
 
 #ccimage {
-top: 40px;
-left: 53%;
 width: 150px;
 height: 150px;
 display: block;
+margin: 0 auto 20px;
 border: 5px solid #fff; overflow: hidden;
 }
 #ccimage img { position: relative !important; display: inline !important;}
-#hello {top: 30px; right: 53%;}
-#ccname {top: 50px; right: 53%;}
-#iam {top: 130px; right: 53%;}
-#ccfunction {top: 150px; right: 53%;}
+#hello, #iam, #hero-focus {margin: 0;}
+#ccname {margin-bottom: 10px;}
+#ccfunction {margin-bottom: 10px; font-size: 28px; line-height: 36px;}
+#hero-focus {font-size: 18px; font-weight: 300; letter-spacing: 0.5px;}
 
 #home p {padding-bottom: 0; font-size: 16px;}
-#home h1 {margin-bottom: 15px;}
+#home h1 {margin-bottom: 10px; font-size: 42px; line-height: 50px;}
+
+.lead-copy {max-width: 760px; margin: 0 auto; text-align: left;}
+.lead-copy p {padding-bottom: 18px;}
+.lead-copy p.intro {font-size: 22px; line-height: 32px; padding-bottom: 22px;}
+.position p {text-align: left;}
+.skills dd .btn {margin: 0 6px 10px 0;}
 
 
 /* ELASTISLIDE */
@@ -360,10 +367,11 @@ input.error, textarea.error {margin-bottom: 10px; }
 
 
 /* header */
-#header {color: #fff; position: fixed; top: 0; height: 40px; text-align: right; z-index: 9999; width: 100%;}
+#header {color: #fff; position: fixed; top: 0; height: 40px; text-align: right; z-index: 9999; width: 100%; overflow: hidden;}
 #header .wrap span {display: none;}
 #header.scrolled {background: #ff6760; }
 #header.scrolled .wrap span {display: inline-block; font-size: 18px; line-height: 35px; margin: 0 2px;}
+#header .wrap {padding-right: 42px; white-space: nowrap; overflow: hidden;}
 #header #menutrigger { position: absolute; top: 0; right: 0; color: #fff !important; line-height: 30px; margin: 0; padding-top: 0; font-size: 20px;}
 #header #navhighlight { position: absolute; top: 5px; right: 35px; }
 
@@ -569,11 +577,19 @@ transition-timing-function: ease;
 	bottom: 15px; right: 15px;
 	}
 
-	#home .wrap .row {padding-top: 0;}
+	#header.scrolled .wrap span {font-size: 15px; line-height: 40px;}
+	#header.scrolled .wrap span + span {display: none;}
+
+	#home .wrap .row {padding-top: 20px;}
 
 	#animation {height: auto;}
 	#animation * {position: relative; display: block; text-align: center; left: auto; right: auto; top: auto; width: auto; }
 	#ccimage { margin: 20px auto; width: 150px; margin-bottom: 20px; overflow: hidden;}
+	#home h1 {font-size: 32px; line-height: 40px;}
+	#ccfunction {font-size: 22px; line-height: 30px;}
+	.lead-copy {text-align: center;}
+	.lead-copy p.intro {font-size: 20px; line-height: 30px;}
+	.position p {text-align: center;}
 
 	form input, form textarea, form label {width: 100%;}
 	form label {text-align: left; margin-bottom: 2px;}

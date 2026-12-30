@@ -53,12 +53,17 @@ module.exports = function(grunt) {
           dest: 'build/'
         },{
           src: [
-            'images/me.jpg',
             'images/favicon.ico',
             'images/apple-*',
             'images/bg-nameplate.png',
             'images/bg-heart.png',
-            'images/bg-user.png'
+            'images/bg-user.png',
+            'images/bg-certificate.png',
+            'images/bg-share_alt.png',
+            'images/bg-cogwheels.png',
+            'images/bg-group.png',
+            'images/bg-comments.png',
+            'images/bg-envelope.png'
           ],
           dest: 'build/'
         }]
