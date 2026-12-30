@@ -227,10 +227,9 @@ margin: 0 auto 20px;
 border: 5px solid #fff; overflow: hidden;
 }
 #ccimage img { position: relative !important; display: inline !important;}
-#hello, #iam, #hero-focus {margin: 0;}
+#hello, #iam {margin: 0;}
 #ccname {margin-bottom: 10px;}
-#ccfunction {margin-bottom: 10px; font-size: 28px; line-height: 36px;}
-#hero-focus {font-size: 18px; font-weight: 300; letter-spacing: 0.5px;}
+#ccfunction {margin: 0 auto 10px; max-width: 860px; font-size: 28px; line-height: 36px;}
 
 #home p {padding-bottom: 0; font-size: 16px;}
 #home h1 {margin-bottom: 10px; font-size: 42px; line-height: 50px;}
@@ -586,7 +585,7 @@ transition-timing-function: ease;
 	#animation * {position: relative; display: block; text-align: center; left: auto; right: auto; top: auto; width: auto; }
 	#ccimage { margin: 20px auto; width: 150px; margin-bottom: 20px; overflow: hidden;}
 	#home h1 {font-size: 32px; line-height: 40px;}
-	#ccfunction {font-size: 22px; line-height: 30px;}
+	#ccfunction {font-size: 22px; line-height: 30px; padding: 0 12px;}
 	.lead-copy {text-align: center;}
 	.lead-copy p.intro {font-size: 20px; line-height: 30px;}
 	.position p {text-align: center;}
