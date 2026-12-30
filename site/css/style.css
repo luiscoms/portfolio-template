@@ -397,6 +397,7 @@ margin-bottom: 45px;
 .position2.last {margin-bottom: 15px;}
 .position2 .dim2thirds {padding-top: 40px;}
 .position2 .dim1third h3, .position2 .dim2thirds h4 {margin-bottom: 10px;}
+.program-alt {font-size: 13px; line-height: 20px; font-style: italic; padding-bottom: 0;}
 
 .more {margin-top: 20px;}
 .more .btn {margin: 0 2px;}
