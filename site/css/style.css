@@ -239,6 +239,7 @@ border: 5px solid #fff; overflow: hidden;
 .lead-copy p.intro {font-size: 22px; line-height: 32px; padding-bottom: 22px;}
 .position p {text-align: left;}
 .skills dd .btn {margin: 0 6px 10px 0;}
+.skills dd {line-height: 1.4;}
 
 
 /* ELASTISLIDE */
