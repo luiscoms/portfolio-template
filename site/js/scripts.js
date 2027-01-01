@@ -1,5 +1,10 @@
 jQuery(document).ready(function ($) {
 
+	var yearNode = document.getElementById('year');
+	if (yearNode) {
+		yearNode.textContent = new Date().getFullYear();
+	}
+
 	/* Parallax
 	Inspired from Parallax Scrolling Tutorial - Smashing Magazine
 	* Author: Richard Shepherd
@@ -149,8 +154,7 @@ jQuery(document).ready(function ($) {
 		$.sidr('close');
 		var targetScroll = $(this).attr('href');
 		var offset = parseInt($(this).attr('data-offset')) || -85;
-		var documentBody = (($.browser.chrome)||($.browser.safari)) ? document.body : document.documentElement;
-	    $(documentBody).stop().animate({scrollTop: $(targetScroll).offset().top + offset}, 1000,'easeInOutCubic');
+	    $('html, body').stop().animate({scrollTop: $(targetScroll).offset().top + offset}, 1000,'easeInOutCubic');
 
 	});
 
@@ -171,8 +175,7 @@ jQuery(document).ready(function ($) {
 	// top of page (action)
 	$('#scrolltop').click(function (e) {
 		e.preventDefault();
-		var documentBody = (($.browser.chrome)||($.browser.safari)) ? document.body : document.documentElement;
-	    $(documentBody).animate({scrollTop: $('#top').offset().top}, 1000,'easeInOutCubic');
+	    $('html, body').animate({scrollTop: $('#top').offset().top}, 1000,'easeInOutCubic');
 	});
 
 	// top of page (show link)
